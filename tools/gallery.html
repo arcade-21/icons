@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pix Icons</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #ffffff;
+        --fg: #111111;
+        --muted: #777777;
+        --line: #cccccc;
+        --hover: #f2f2f2;
+        --icon-size: 32px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #111111;
+          --fg: #eeeeee;
+          --muted: #999999;
+          --line: #333333;
+          --hover: #1c1c1c;
+        }
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        border-radius: 0;
+      }
+      html,
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+      }
+      body {
+        font: 13px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      }
+      main {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 24px 16px 48px;
+      }
+      header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 8px 12px;
+        margin-bottom: 16px;
+      }      h1 {
+        font-size: 16px;
+        font-weight: 600;
+        margin: 0;
+      }
+      header span {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .toolbar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 12px;
+      }
+      input,
+      button {
+        font: inherit;
+        color: inherit;
+        background: var(--bg);
+        border: 1px solid var(--line);
+        padding: 6px 8px;
+      }
+      input:focus,
+      button:focus-visible {
+        outline: 1px solid var(--fg);
+        outline-offset: 1px;
+      }
+      input[type='search'] {
+        flex: 1 1 200px;
+        min-width: 160px;
+      }
+      input[type='range'] {
+        width: 100px;
+        padding: 0;
+        border: 0;
+        accent-color: var(--fg);
+      }
+      button {
+        cursor: pointer;
+      }
+      .size {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 11px;
+        margin-bottom: 12px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+        border-top: 1px solid var(--line);
+        border-left: 1px solid var(--line);
+      }
+      .icon {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        padding: 16px 6px 10px;
+        background: var(--bg);
+        color: inherit;
+        border: 0;
+        border-right: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        cursor: pointer;
+      }
+      .icon:hover {
+        background: var(--hover);
+      }
+      .glyph {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 56px;
+      }
+      .glyph svg {
+        width: var(--icon-size);
+        height: var(--icon-size);
+      }
+      .label {
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        color: var(--muted);
+        font-size: 10px;
+      }
+      .icon:hover .label {
+        color: var(--fg);
+      }
+      .empty {
+        grid-column: 1 / -1;
+        padding: 48px 0;
+        text-align: center;
+        color: var(--muted);
+      }
+      footer {
+        margin-top: 24px;
+        text-align: center;
+        color: var(--muted);
+        font-size: 11px;
+        line-height: 1.8;
+      }
+      footer a {
+        color: inherit;
+        text-underline-offset: 2px;
+      }
+      footer a:hover {
+        color: var(--fg);
+      }
+      .toast {
+        position: fixed;
+        left: 16px;
+        bottom: 16px;
+        max-width: calc(100vw - 32px);
+        padding: 8px 10px;
+        background: var(--fg);
+        color: var(--bg);
+        font-size: 12px;
+        opacity: 0;
+        pointer-events: none;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .toast.show {
+        opacity: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Pix Icons</h1>
+        <span id="count">__ICON_COUNT__ icons</span>
+      </header>
+
+      <div class="toolbar">
+        <input
+          id="search"
+          type="search"
+          placeholder="Search icons…"
+          autocomplete="off"
+          spellcheck="false"
+          aria-label="Search icons"
+        />
+        <div class="size">
+          <label for="size">Size</label>
+          <input id="size" type="range" min="8" max="64" step="8" value="32" />
+          <span id="sizeLabel">32</span>
+        </div>
+      </div>
+
+      <div class="meta" id="meta"></div>
+      <div class="grid" id="grid"></div>
+
+      <footer>
+        Click an icon to copy its React snippet.
+        <a href="https://github.com/nicked-nicky/pix-icons">GitHub</a>
+      </footer>
+    </main>
+
+    <div class="toast" id="toast"></div>
+
+    <script type="module">
+      const grid = document.getElementById('grid')
+      const search = document.getElementById('search')
+      const sizeInput = document.getElementById('size')
+      const sizeLabel = document.getElementById('sizeLabel')
+      const meta = document.getElementById('meta')
+      const count = document.getElementById('count')
+      const toast = document.getElementById('toast')
+
+      let icons = []
+      let currentSize = 32
+
+      sizeInput.addEventListener('input', () => {
+        currentSize = Number(sizeInput.value)
+        sizeLabel.textContent = String(currentSize)
+        document.documentElement.style.setProperty('--icon-size', currentSize + 'px')
+      })
+
+      function snippet(icon) {
+        const size = currentSize
+        const name = icon.export
+        return `import { ${name} } from '@nicked-nicky/pix-icons-react'\n\n<${name} size={${size}} />`
+      }
+
+      let toastTimer
+      function showToast(message) {
+        toast.textContent = message
+        toast.classList.add('show')
+        clearTimeout(toastTimer)
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 1600)
+      }
+
+      async function copy(text) {
+        try {
+          await navigator.clipboard.writeText(text)
+        } catch {
+          const area = document.createElement('textarea')
+          area.value = text
+          area.style.position = 'fixed'
+          area.style.opacity = '0'
+          document.body.appendChild(area)
+          area.select()
+          document.execCommand('copy')
+          area.remove()
+        }
+      }
+
+      function render(list) {
+        grid.replaceChildren()
+        if (list.length === 0) {
+          const empty = document.createElement('div')
+          empty.className = 'empty'
+          empty.textContent = 'No icons match that search.'
+          grid.append(empty)
+          return
+        }
+
+        const fragment = document.createDocumentFragment()
+        for (const icon of list) {
+          const button = document.createElement('button')
+          button.type = 'button'
+          button.className = 'icon'
+          button.title = 'Copy ' + icon.name
+          button.innerHTML =
+            '<span class="glyph"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="sprite.svg#pix-' +
+            icon.name +
+            '"></use></svg></span><span class="label">' +
+            icon.name +
+            '</span>'
+          button.addEventListener('click', async () => {
+            const value = snippet(icon)
+            await copy(value)
+            showToast('Copied ' + value.split('\n')[0])
+          })
+          fragment.append(button)
+        }
+        grid.append(fragment)
+      }
+
+      function applyFilter() {
+        const q = search.value.trim().toLowerCase()
+        const filtered = q
+          ? icons.filter(
+              (icon) =>
+                icon.name.includes(q) ||
+                icon.export.toLowerCase().includes(q) ||
+                icon.title.toLowerCase().includes(q),
+            )
+          : icons
+        meta.textContent = (q ? filtered.length + ' of ' : '') + icons.length + ' icons'
+        render(filtered)
+      }
+
+      search.addEventListener('input', applyFilter)
+
+      const response = await fetch('icons.json')
+      const manifest = await response.json()
+      icons = manifest.icons
+      count.textContent = icons.length + ' icons'
+      applyFilter()
+    </script>
+  </body>
+</html>

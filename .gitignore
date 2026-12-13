@@ -1,0 +1,13 @@
+node_modules/
+
+# generated output
+dist/
+site/
+
+*.tsbuildinfo
+*.tgz
+.env
+.env.*
+.npmrc
+.DS_Store
+*.log
