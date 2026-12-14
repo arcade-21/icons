@@ -4,6 +4,7 @@
  * Reads icons/*.svg, normalizes names, and writes:
  *   src/icons.generated.tsx  (icon data + components)
  *   site/                    (SVGs, sprite, manifest, gallery, public assets)
+ *   package.json, README.md  (icon count in the description, when it changed)
  *
  * Everything else in the package is hand-written.
  */
@@ -45,7 +46,15 @@ interface Icon {
   elements: Element[]
 }
 
-const pkg = JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8')) as { version: string }
+const pkg = JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8')) as {
+  version: string
+  description: string
+}
+
+/** Keep the package description in sync with the icon count. */
+function description(count: number): string {
+  return `${count} hand-drawn 16x16 pixel icons as React components, by Arcade 21.`
+}
 
 function slugify(file: string): string {
   const slug = file
@@ -228,10 +237,40 @@ function emitSite(icons: Icon[]): void {
   write(join(SITE, 'index.html'), gallery.replaceAll('__ICON_COUNT__', String(icons.length)))
 }
 
+/**
+ * Update the hand-written icon count so the descriptions never drift.
+ * Only writes when a file would actually change, to keep diffs quiet.
+ */
+function updateDescriptions(count: number): string[] {
+  const updated: string[] = []
+
+  pkg.description = description(count)
+  const pkgPath = join(ROOT, 'package.json')
+  const pkgContents = `${JSON.stringify(pkg, null, 2)}\n`
+  if (pkgContents !== readFileSync(pkgPath, 'utf8')) {
+    write(pkgPath, pkgContents)
+    updated.push('package.json')
+  }
+
+  const readmePath = join(ROOT, 'README.md')
+  const readme = readFileSync(readmePath, 'utf8')
+  const nextReadme = readme
+    .replace(/\b\d+ hand-drawn 16×16 pixel icons/g, `${count} hand-drawn 16×16 pixel icons`)
+    .replace(/\*\*\d+ icons\*\*/g, `**${count} icons**`)
+  if (nextReadme !== readme) {
+    write(readmePath, nextReadme)
+    updated.push('README.md')
+  }
+
+  return updated
+}
+
 const icons = loadIcons()
 emitReact(icons)
 emitSite(icons)
+const updated = updateDescriptions(icons.length)
 
 console.log(`Generated ${icons.length} icons.`)
 console.log('  src/icons.generated.tsx')
 console.log(`  site/ (${icons.length} SVGs, sprite, manifest, gallery)`)
+for (const file of updated) console.log(`  ${file} (description count updated)`)

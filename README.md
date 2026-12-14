@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/arcade-21/icons/main/public/logo.svg" width="600" alt="Arcade 21 Icons" />
 
-<p><strong>158 hand-drawn 16×16 pixel icons for React. For now.</strong><br />
+<p><strong>162 hand-drawn 16×16 pixel icons for React. For now.</strong><br />
 Monochrome, themeable, tree-shakeable and typed.
 The icon companion to <a href="https://github.com/arcade-21/ui">Arcade 21 UI</a>.</p>
 
@@ -21,7 +21,7 @@ The icon companion to <a href="https://github.com/arcade-21/ui">Arcade 21 UI</a>
 
 ## Features
 
-- **158 icons** — hand-drawn on a 16×16 grid.
+- **162 icons** — hand-drawn on a 16×16 grid.
 - **Themeable** — every glyph uses `currentColor`.
 - **Tree-shakeable** — import only the icons you render.
 - **Typed** — written in TypeScript; declarations are included.

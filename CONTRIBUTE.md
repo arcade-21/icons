@@ -34,7 +34,7 @@ icons/My Icon.svg
 npm run generate
 ```
 
-There is no registry file. The generator discovers every SVG in `icons/` and updates `src/icons.generated.tsx`. Commit that file with the SVG.
+There is no registry file. The generator discovers every SVG in `icons/` and updates `src/icons.generated.tsx`. It also refreshes the icon count in the `package.json` description and `README.md`. Commit those files with the SVG.
 
 If the generated name is wrong, add an override to `NAME_OVERRIDES` in `tools/generate.ts` and run the generator again. Do not edit `src/icons.generated.tsx` by hand.
 

@@ -381,11 +381,15 @@ export const Check = /*#__PURE__*/ createIconComponent(
 
 const ChevronDownUpIcon: IconNode = [
   ["path", {
-    "d": "M9 9H7V10H6V11H5V12H4V13H3V14H6V13H7V12H9V13H10V14H13V13H12V12H11V11H10V10H9V9Z",
+    "d": "M10 7H6V5H10V7ZM12 5H10V3H12V5ZM6 5H4V3H6V5ZM14 3H12V1H14V3ZM4 3H2V1H4V3Z",
+    "fill-rule": "evenodd",
+    "clip-rule": "evenodd",
     "fill": "currentColor",
   }],
   ["path", {
-    "d": "M7 7L9 7L9 6L10 6L10 5L11 5L11 4L12 4L12 3L13 3L13 2L10 2L10 3L9 3L9 4L7 4L7 3L6 3L6 2L3 2L3 3L4 3L4 4L5 4L5 5L6 5L6 6L7 6L7 7Z",
+    "d": "M6 9H10V11H6V9ZM4 11H6V13H4V11ZM10 11H12V13H10V11ZM2 13H4V15H2V13ZM12 13H14V15H12V13Z",
+    "fill-rule": "evenodd",
+    "clip-rule": "evenodd",
     "fill": "currentColor",
   }],
 ]
@@ -397,7 +401,9 @@ export const ChevronDownUp = /*#__PURE__*/ createIconComponent(
 
 const ChevronDownIcon: IconNode = [
   ["path", {
-    "d": "M7 10.5L9 10.5L9 9.5L10 9.5L10 8.5L11 8.5L11 7.5L12 7.5L12 6.5L13 6.5L13 5.5L10 5.5L10 6.5L9 6.5L9 7.5L7 7.5L7 6.5L6 6.5L6 5.5L3 5.5L3 6.5L4 6.5L4 7.5L5 7.5L5 8.5L6 8.5L6 9.5L7 9.5L7 10.5Z",
+    "d": "M10.3333 11H5.66667V8.66667H10.3333V11ZM12.6667 8.66667H10.3333V6.33333H12.6667V8.66667ZM5.66667 8.66667H3.33333V6.33333H5.66667V8.66667ZM15 6.33333H12.6667V4H15V6.33333ZM3.33333 6.33333H1V4H3.33333V6.33333Z",
+    "fill-rule": "evenodd",
+    "clip-rule": "evenodd",
     "fill": "currentColor",
   }],
 ]
@@ -409,11 +415,15 @@ export const ChevronDown = /*#__PURE__*/ createIconComponent(
 
 const ChevronLeftRightIcon: IconNode = [
   ["path", {
-    "d": "M14 9L14 7L13 7L13 6L12 6L12 5L11 5L11 4L10 4L10 3L9 3L9 6L10 6L10 7L11 7L11 9L10 9L10 10L9 10L9 13L10 13L10 12L11 12L11 11L12 11L12 10L13 10L13 9L14 9Z",
+    "d": "M1 10V6H3V10H1ZM3 12V10H5V12H3ZM3 6V4H5V6H3ZM5 14V12H7V14H5ZM5 4V2H7V4H5Z",
+    "fill-rule": "evenodd",
+    "clip-rule": "evenodd",
     "fill": "currentColor",
   }],
   ["path", {
-    "d": "M2 7L2 9L3 9L3 10L4 10L4 11L5 11L5 12L6 12L6 13L7 13L7 10L6 10L6 9L5 9L5 7L6 7L6 6L7 6L7 3L6 3L6 4L5 4L5 5L4 5L4 6L3 6L3 7L2 7Z",
+    "d": "M15 6V10H13V6H15ZM13 4V6H11V4H13ZM13 10V12H11V10H13ZM11 2V4H9V2H11ZM11 12V14H9V12H11Z",
+    "fill-rule": "evenodd",
+    "clip-rule": "evenodd",
     "fill": "currentColor",
   }],
 ]
@@ -425,7 +435,9 @@ export const ChevronLeftRight = /*#__PURE__*/ createIconComponent(
 
 const ChevronLeftIcon: IconNode = [
   ["path", {
-    "d": "M5.5 7L5.5 9L6.5 9L6.5 10L7.5 10L7.5 11L8.5 11L8.5 12L9.5 12L9.5 13L10.5 13L10.5 10L9.5 10L9.5 9L8.5 9L8.5 7L9.5 7L9.5 6L10.5 6L10.5 3L9.5 3L9.5 4L8.5 4L8.5 5L7.5 5L7.5 6L6.5 6L6.5 7L5.5 7Z",
+    "d": "M4 10.3333V5.66667H6.33333V10.3333H4ZM6.33333 12.6667V10.3333H8.66667V12.6667H6.33333ZM6.33333 5.66667V3.33333H8.66667V5.66667H6.33333ZM8.66667 15V12.6667H11V15H8.66667ZM8.66667 3.33333V1H11V3.33333H8.66667Z",
+    "fill-rule": "evenodd",
+    "clip-rule": "evenodd",
     "fill": "currentColor",
   }],
 ]
@@ -437,11 +449,15 @@ export const ChevronLeft = /*#__PURE__*/ createIconComponent(
 
 const ChevronRightLeftIcon: IconNode = [
   ["path", {
-    "d": "M7 9L7 7L6 7L6 6L5 6L5 5L4 5L4 4L3 4L3 3L2 3L2 6L3 6L3 7L4 7L4 9L3 9L3 10L2 10L2 13L3 13L3 12L4 12L4 11L5 11L5 10L6 10L6 9L7 9Z",
+    "d": "M7 6V10H5V6H7ZM5 4V6H3V4H5ZM5 10V12H3V10H5ZM3 2V4H1V2H3ZM3 12V14H1V12H3Z",
+    "fill-rule": "evenodd",
+    "clip-rule": "evenodd",
     "fill": "currentColor",
   }],
   ["path", {
-    "d": "M9 7L9 9L10 9L10 10L11 10L11 11L12 11L12 12L13 12L13 13L14 13L14 10L13 10L13 9L12 9L12 7L13 7L13 6L14 6L14 3L13 3L13 4L12 4L12 5L11 5L11 6L10 6L10 7L9 7Z",
+    "d": "M9 10V6H11V10H9ZM11 12V10H13V12H11ZM11 6V4H13V6H11ZM13 14V12H15V14H13ZM13 4V2H15V4H13Z",
+    "fill-rule": "evenodd",
+    "clip-rule": "evenodd",
     "fill": "currentColor",
   }],
 ]
@@ -453,7 +469,9 @@ export const ChevronRightLeft = /*#__PURE__*/ createIconComponent(
 
 const ChevronRightIcon: IconNode = [
   ["path", {
-    "d": "M10.5 9L10.5 7L9.5 7L9.5 6L8.5 6L8.5 5L7.5 5L7.5 4L6.5 4L6.5 3L5.5 3L5.5 6L6.5 6L6.5 7L7.5 7L7.5 9L6.5 9L6.5 10L5.5 10L5.5 13L6.5 13L6.5 12L7.5 12L7.5 11L8.5 11L8.5 10L9.5 10L9.5 9L10.5 9Z",
+    "d": "M11 5.66667V10.3333H8.66667V5.66667H11ZM8.66667 3.33333V5.66667H6.33333V3.33333H8.66667ZM8.66667 10.3333V12.6667H6.33333V10.3333H8.66667ZM6.33333 1V3.33333H4V1H6.33333ZM6.33333 12.6667V15H4V12.6667H6.33333Z",
+    "fill-rule": "evenodd",
+    "clip-rule": "evenodd",
     "fill": "currentColor",
   }],
 ]
@@ -465,11 +483,15 @@ export const ChevronRight = /*#__PURE__*/ createIconComponent(
 
 const ChevronUpDownIcon: IconNode = [
   ["path", {
-    "d": "M9 2H7V3H6V4H5V5H4V6H3V7H6V6H7V5H9V6H10V7H13V6H12V5H11V4H10V3H9V2Z",
+    "d": "M6 1H10V3H6V1ZM4 3H6V5H4V3ZM10 3H12V5H10V3ZM2 5H4V7H2V5ZM12 5H14V7H12V5Z",
+    "fill-rule": "evenodd",
+    "clip-rule": "evenodd",
     "fill": "currentColor",
   }],
   ["path", {
-    "d": "M7 14L9 14L9 13L10 13L10 12L11 12L11 11L12 11L12 10L13 10L13 9L10 9L10 10L9 10L9 11L7 11L7 10L6 10L6 9L3 9L3 10L4 10L4 11L5 11L5 12L6 12L6 13L7 13L7 14Z",
+    "d": "M10 15H6V13H10V15ZM12 13H10V11H12V13ZM6 13H4V11H6V13ZM14 11H12V9H14V11ZM4 11H2V9H4V11Z",
+    "fill-rule": "evenodd",
+    "clip-rule": "evenodd",
     "fill": "currentColor",
   }],
 ]
@@ -481,7 +503,9 @@ export const ChevronUpDown = /*#__PURE__*/ createIconComponent(
 
 const ChevronUpIcon: IconNode = [
   ["path", {
-    "d": "M9 5H7V6H6V7H5V8H4V9H3V10H6V9H7V8H9V9H10V10H13V9H12V8H11V7H10V6H9V5Z",
+    "d": "M5.66667 4H10.3333V6.33333H5.66667V4ZM3.33333 6.33333H5.66667V8.66667H3.33333V6.33333ZM10.3333 6.33333H12.6667V8.66667H10.3333V6.33333ZM1 8.66667H3.33333V11H1V8.66667ZM12.6667 8.66667H15V11H12.6667V8.66667Z",
+    "fill-rule": "evenodd",
+    "clip-rule": "evenodd",
     "fill": "currentColor",
   }],
 ]
@@ -513,7 +537,7 @@ export const Chevron2DownUp = /*#__PURE__*/ createIconComponent(
 
 const Chevron2DownIcon: IconNode = [
   ["path", {
-    "d": "M12 5L12 8L11 8L11 9L10 9L10 10L9 10L9 11L7 11L7 10L6 10L6 9L5 9L5 8L4 8L4 5L6 5L6 6L7 6L7 7L9 7L9 6L10 6L10 5L12 5Z",
+    "d": "M10.3333 13H5.66667V10.5H3.33333V8H1V3H3.33333V5.5H5.66667V8H10.3333V5.5H12.6667V3H15V8H12.6667V10.5H10.3333V13Z",
     "fill-rule": "evenodd",
     "clip-rule": "evenodd",
     "fill": "currentColor",
@@ -547,7 +571,7 @@ export const Chevron2LeftRight = /*#__PURE__*/ createIconComponent(
 
 const Chevron2LeftIcon: IconNode = [
   ["path", {
-    "d": "M11 12L8 12L8 11L7 11L7 10L6 10L6 9L5 9L5 7L6 7L6 6L7 6L7 5L8 5L8 4L11 4L11 6L10 6L10 7L9 7L9 9L10 9L10 10L11 10L11 12Z",
+    "d": "M3 10.3333V5.66667H5.5V3.33333H8V1H13V3.33333H10.5V5.66667H8V10.3333H10.5V12.6667H13V15H8V12.6667H5.5V10.3333H3Z",
     "fill-rule": "evenodd",
     "clip-rule": "evenodd",
     "fill": "currentColor",
@@ -581,7 +605,7 @@ export const Chevron2RightLeft = /*#__PURE__*/ createIconComponent(
 
 const Chevron2RightIcon: IconNode = [
   ["path", {
-    "d": "M5 4L8 4V5L9 5V6L10 6V7H11V9H10V10H9L9 11H8V12H5V10H6V9H7L7 7H6V6H5V4Z",
+    "d": "M13 5.66667V10.3333H10.5V12.6667H8V15H3V12.6667H5.5V10.3333H8V5.66667H5.5V3.33333H3V1H8V3.33333H10.5V5.66667H13Z",
     "fill-rule": "evenodd",
     "clip-rule": "evenodd",
     "fill": "currentColor",
@@ -615,7 +639,7 @@ export const Chevron2UpDown = /*#__PURE__*/ createIconComponent(
 
 const Chevron2UpIcon: IconNode = [
   ["path", {
-    "d": "M4 11L4 8L5 8L5 7L6 7L6 6L7 6L7 5L9 5L9 6L10 6L10 7L11 7L11 8L12 8L12 11L10 11L10 10L9 10L9 9L7 9L7 10L6 10L6 11L4 11Z",
+    "d": "M5.66667 3H10.3333V5.5H12.6667V8H15V13H12.6667V10.5H10.3333V8H5.66667V10.5H3.33333V13H1V8H3.33333V5.5H5.66667V3Z",
     "fill-rule": "evenodd",
     "clip-rule": "evenodd",
     "fill": "currentColor",
@@ -797,7 +821,7 @@ export const Copy = /*#__PURE__*/ createIconComponent(
 
 const CornerDownLeftIcon: IconNode = [
   ["path", {
-    "d": "M13 3H11V7H10V8H7V7H8V5H6V6H5V7H4V8H3V10H4V11H5V12H6V13H8V11H7V10H11V9H12V8H13V3Z",
+    "d": "M15 1H12.6667V8H5.66667V5.66667H3.33333V8H1V10.3333H3.33333V12.6667H5.66667V10.3333H15V1ZM8 3.33333H5.66667V5.66667H8V3.33333ZM8 12.6667H5.66667V15H8V12.6667Z",
     "fill-rule": "evenodd",
     "clip-rule": "evenodd",
     "fill": "currentColor",
@@ -811,7 +835,7 @@ export const CornerDownLeft = /*#__PURE__*/ createIconComponent(
 
 const CornerDownRightIcon: IconNode = [
   ["path", {
-    "d": "M3 3H5V7H6V8H9V7H8V5H10V6H11V7H12V8H13V10H12V11H11V12H10V13H8V11H9V10H5V9H4V8H3V3Z",
+    "d": "M1 1H3.33333V8H10.3333V5.66667H12.6667V8H15V10.3333H12.6667V12.6667H10.3333V10.3333H1V1ZM8 3.33333H10.3333V5.66667H8V3.33333ZM8 12.6667H10.3333V15H8V12.6667Z",
     "fill-rule": "evenodd",
     "clip-rule": "evenodd",
     "fill": "currentColor",
@@ -825,7 +849,7 @@ export const CornerDownRight = /*#__PURE__*/ createIconComponent(
 
 const CornerLeftDownIcon: IconNode = [
   ["path", {
-    "d": "M3 3V5H7V6H8V9H7V8H5V10H6V11H7V12H8V13H10V12H11V11H12V10H13V8H11V9H10V5H9V4H8V3H3Z",
+    "d": "M1 1V3.33333H8V10.3333H5.66667V12.6667H8V15H10.3333V12.6667H12.6667V10.3333H10.3333V1H1ZM3.33333 8V10.3333H5.66667V8H3.33333ZM12.6667 8V10.3333H15V8H12.6667Z",
     "fill-rule": "evenodd",
     "clip-rule": "evenodd",
     "fill": "currentColor",
@@ -839,7 +863,7 @@ export const CornerLeftDown = /*#__PURE__*/ createIconComponent(
 
 const CornerLeftUpIcon: IconNode = [
   ["path", {
-    "d": "M13 13V11H9V10H8V7H9V8H11V6H10V5H9V4H8V3H6V4H5V5H4V6H3V8H5V7H6V11H7V12H8V13H13Z",
+    "d": "M1 15V12.6667H8V5.66667H5.66667V3.33333H8V1H10.3333V3.33333H12.6667V5.66667H10.3333V15H1ZM3.33333 8V5.66667H5.66667V8H3.33333ZM12.6667 8V5.66667H15V8H12.6667Z",
     "fill-rule": "evenodd",
     "clip-rule": "evenodd",
     "fill": "currentColor",
@@ -853,7 +877,7 @@ export const CornerLeftUp = /*#__PURE__*/ createIconComponent(
 
 const CornerRightDownIcon: IconNode = [
   ["path", {
-    "d": "M13 3V5H9V6H8V9H9V8H11V10H10V11H9V12H8V13H6V12H5V11H4V10H3V8H5V9H6V5H7V4H8V3H13Z",
+    "d": "M15 1V3.33333H8V10.3333H10.3333V12.6667H8V15H5.66667V12.6667H3.33333V10.3333H5.66667V1H15ZM12.6667 8V10.3333H10.3333V8H12.6667ZM3.33333 8V10.3333H1V8H3.33333Z",
     "fill-rule": "evenodd",
     "clip-rule": "evenodd",
     "fill": "currentColor",
@@ -867,7 +891,7 @@ export const CornerRightDown = /*#__PURE__*/ createIconComponent(
 
 const CornerRightUpIcon: IconNode = [
   ["path", {
-    "d": "M3 13V11H7V10H8V7H7V8H5V6H6V5H7V4H8V3H10V4H11V5H12V6H13V8H11V7H10V11H9V12H8V13H3Z",
+    "d": "M15 15V12.6667H8V5.66667H10.3333V3.33333H8V1H5.66667V3.33333H3.33333V5.66667H5.66667V15H15ZM12.6667 8V5.66667H10.3333V8H12.6667ZM3.33333 8V5.66667H1V8H3.33333Z",
     "fill-rule": "evenodd",
     "clip-rule": "evenodd",
     "fill": "currentColor",
@@ -881,7 +905,7 @@ export const CornerRightUp = /*#__PURE__*/ createIconComponent(
 
 const CornerUpLeftIcon: IconNode = [
   ["path", {
-    "d": "M13 13H11V9H10V8H7V9H8V11H6V10H5V9H4V8H3V6H4V5H5V4H6V3H8V5H7V6H11V7H12V8H13V13Z",
+    "d": "M15 15H12.6667V8H5.66667V10.3333H3.33333V8H1V5.66667H3.33333V3.33333H5.66667V5.66667H15V15ZM8 12.6667H5.66667V10.3333H8V12.6667ZM8 3.33333H5.66667V1H8V3.33333Z",
     "fill-rule": "evenodd",
     "clip-rule": "evenodd",
     "fill": "currentColor",
@@ -895,7 +919,7 @@ export const CornerUpLeft = /*#__PURE__*/ createIconComponent(
 
 const CornerUpRightIcon: IconNode = [
   ["path", {
-    "d": "M3 13H5V9H6V8H9V9H8V11H10V10H11V9H12V8H13V6H12V5H11V4H10V3H8V5H9V6H5V7H4V8H3V13Z",
+    "d": "M1 15H3.33333V8H10.3333V10.3333H12.6667V8H15V5.66667H12.6667V3.33333H10.3333V5.66667H1V15ZM8 12.6667H10.3333V10.3333H8V12.6667ZM8 3.33333H10.3333V1H8V3.33333Z",
     "fill-rule": "evenodd",
     "clip-rule": "evenodd",
     "fill": "currentColor",
@@ -933,6 +957,62 @@ const DocumentIcon: IconNode = [
 export const Document = /*#__PURE__*/ createIconComponent(
   DocumentIcon,
   'Document',
+)
+
+const DoubleChevronDownIcon: IconNode = [
+  ["path", {
+    "d": "M10.3333 15H5.66667V12.6667H10.3333V15ZM12.6667 12.6667H10.3333V10.3333H12.6667V12.6667ZM5.66667 12.6667H3.33333V10.3333H5.66667V12.6667ZM15 10.3333H12.6667V8H15V10.3333ZM3.33333 10.3333H1V8H3.33333V10.3333ZM10.3333 8H5.66667V5.66667H10.3333V8ZM12.6667 5.66667H10.3333V3.33333H12.6667V5.66667ZM5.66667 5.66667H3.33333V3.33333H5.66667V5.66667ZM15 3.33333H12.6667V1H15V3.33333ZM3.33333 3.33333H1V1H3.33333V3.33333Z",
+    "fill-rule": "evenodd",
+    "clip-rule": "evenodd",
+    "fill": "currentColor",
+  }],
+]
+
+export const DoubleChevronDown = /*#__PURE__*/ createIconComponent(
+  DoubleChevronDownIcon,
+  'DoubleChevronDown',
+)
+
+const DoubleChevronLeftIcon: IconNode = [
+  ["path", {
+    "d": "M1 10.3333V5.66667H3.33333V10.3333H1ZM3.33333 12.6667V10.3333H5.66667V12.6667H3.33333ZM3.33333 5.66667V3.33333H5.66667V5.66667H3.33333ZM5.66667 15V12.6667H8V15H5.66667ZM5.66667 3.33333V1H8V3.33333H5.66667ZM8 10.3333V5.66667H10.3333V10.3333H8ZM10.3333 12.6667V10.3333H12.6667V12.6667H10.3333ZM10.3333 5.66667V3.33333H12.6667V5.66667H10.3333ZM12.6667 15V12.6667H15V15H12.6667ZM12.6667 3.33333V1H15V3.33333H12.6667Z",
+    "fill-rule": "evenodd",
+    "clip-rule": "evenodd",
+    "fill": "currentColor",
+  }],
+]
+
+export const DoubleChevronLeft = /*#__PURE__*/ createIconComponent(
+  DoubleChevronLeftIcon,
+  'DoubleChevronLeft',
+)
+
+const DoubleChevronRightIcon: IconNode = [
+  ["path", {
+    "d": "M15 5.66667V10.3333H12.6667V5.66667H15ZM12.6667 3.33333V5.66667H10.3333V3.33333H12.6667ZM12.6667 10.3333V12.6667H10.3333V10.3333H12.6667ZM10.3333 1V3.33333H8V1H10.3333ZM10.3333 12.6667V15H8V12.6667H10.3333ZM8 5.66667V10.3333H5.66667V5.66667H8ZM5.66667 3.33333V5.66667H3.33333V3.33333H5.66667ZM5.66667 10.3333V12.6667H3.33333V10.3333H5.66667ZM3.33333 1V3.33333H1V1H3.33333ZM3.33333 12.6667V15H1V12.6667H3.33333Z",
+    "fill-rule": "evenodd",
+    "clip-rule": "evenodd",
+    "fill": "currentColor",
+  }],
+]
+
+export const DoubleChevronRight = /*#__PURE__*/ createIconComponent(
+  DoubleChevronRightIcon,
+  'DoubleChevronRight',
+)
+
+const DoubleChevronUpIcon: IconNode = [
+  ["path", {
+    "d": "M5.66667 1H10.3333V3.33333H5.66667V1ZM3.33333 3.33333H5.66667V5.66667H3.33333V3.33333ZM10.3333 3.33333H12.6667V5.66667H10.3333V3.33333ZM1 5.66667H3.33333V8H1V5.66667ZM12.6667 5.66667H15V8H12.6667V5.66667ZM5.66667 8H10.3333V10.3333H5.66667V8ZM3.33333 10.3333H5.66667V12.6667H3.33333V10.3333ZM10.3333 10.3333H12.6667V12.6667H10.3333V10.3333ZM1 12.6667H3.33333V15H1V12.6667ZM12.6667 12.6667H15V15H12.6667V12.6667Z",
+    "fill-rule": "evenodd",
+    "clip-rule": "evenodd",
+    "fill": "currentColor",
+  }],
+]
+
+export const DoubleChevronUp = /*#__PURE__*/ createIconComponent(
+  DoubleChevronUpIcon,
+  'DoubleChevronUp',
 )
 
 const DownloadIcon: IconNode = [
@@ -1751,7 +1831,7 @@ export const PushPin = /*#__PURE__*/ createIconComponent(
 
 const RedoIcon: IconNode = [
   ["path", {
-    "d": "M10 3H9V5H6V6H5V7H4V11H5V12H6V13H10V11H7V10H6V8H7V7H9V9H10V8H11V7H12V5H11V4H10V3Z",
+    "d": "M10.3333 1H8V3.33333H10.3333V1ZM12.6667 3.33333H10.3333V5.66667H3.33333V8H10.3333V10.3333H12.6667V8H15V5.66667H12.6667V3.33333ZM3.33333 8H1V12.6667H3.33333V8ZM10.3333 10.3333H8V12.6667H10.3333V10.3333ZM5.66667 12.6667H3.33333V15H5.66667V12.6667Z",
     "fill-rule": "evenodd",
     "clip-rule": "evenodd",
     "fill": "currentColor",
@@ -1989,7 +2069,7 @@ export const Trash = /*#__PURE__*/ createIconComponent(
 
 const UndoIcon: IconNode = [
   ["path", {
-    "d": "M6 3H7V5H10V6H11V7H12V11H11V12H10V13H6V11H9V10H10V8H9V7H7V9H6V8H5V7H4V5H5V4H6V3Z",
+    "d": "M5.66667 1H8V3.33333H5.66667V1ZM3.33333 3.33333H5.66667V5.66667H12.6667V8H5.66667V10.3333H3.33333V8H1V5.66667H3.33333V3.33333ZM12.6667 8H15V12.6667H12.6667V8ZM5.66667 10.3333H8V12.6667H5.66667V10.3333ZM10.3333 12.6667H12.6667V15H10.3333V12.6667Z",
     "fill-rule": "evenodd",
     "clip-rule": "evenodd",
     "fill": "currentColor",
