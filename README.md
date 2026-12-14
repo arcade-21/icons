@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/arcade-21/icons/main/public/logo.svg" width="300" alt="Arcade 21 Icons" />
+<img src="https://raw.githubusercontent.com/arcade-21/icons/main/public/logo.svg" width="600" alt="Arcade 21 Icons" />
 
 <p><strong>158 hand-drawn 16×16 pixel icons for React. For now.</strong><br />
 Monochrome, themeable, tree-shakeable and typed.
