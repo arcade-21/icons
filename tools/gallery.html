@@ -3,7 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Pix Icons</title>
+    <title>Arcade 21 Icons</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <style>
       :root {
         color-scheme: light dark;
@@ -46,13 +47,15 @@
       header {
         display: flex;
         flex-wrap: wrap;
-        align-items: baseline;
+        align-items: flex-end;
         gap: 8px 12px;
         margin-bottom: 16px;
-      }      h1 {
-        font-size: 16px;
-        font-weight: 600;
-        margin: 0;
+      }
+      .logo {
+        display: block;
+        width: 220px;
+        max-width: 100%;
+        height: auto;
       }
       header span {
         color: var(--muted);
@@ -189,7 +192,7 @@
   <body>
     <main>
       <header>
-        <h1>Pix Icons</h1>
+        <img class="logo" src="logo.svg" width="1227" height="264" alt="Arcade 21 Icons" />
         <span id="count">__ICON_COUNT__ icons</span>
       </header>
 
@@ -214,7 +217,7 @@
 
       <footer>
         Click an icon to copy its React snippet.
-        <a href="https://github.com/nicked-nicky/pix-icons">GitHub</a>
+        <a href="https://github.com/arcade-21/icons">GitHub</a>
       </footer>
     </main>
 
@@ -241,7 +244,7 @@
       function snippet(icon) {
         const size = currentSize
         const name = icon.export
-        return `import { ${name} } from '@nicked-nicky/pix-icons-react'\n\n<${name} size={${size}} />`
+        return `import { ${name} } from '@arcade-21/icons'\n\n<${name} size={${size}} />`
       }
 
       let toastTimer
@@ -284,7 +287,7 @@
           button.className = 'icon'
           button.title = 'Copy ' + icon.name
           button.innerHTML =
-            '<span class="glyph"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="sprite.svg#pix-' +
+            '<span class="glyph"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="sprite.svg#arcade-' +
             icon.name +
             '"></use></svg></span><span class="label">' +
             icon.name +

@@ -54,7 +54,7 @@ const server = createServer(async (request, response) => {
 })
 
 server.listen(PORT, () => {
-  console.log(`Pix Icons gallery: http://localhost:${PORT}`)
+  console.log(`Arcade 21 Icons gallery: http://localhost:${PORT}`)
   console.log(`  manifest: http://localhost:${PORT}/icons.json`)
   console.log(`  icon:     http://localhost:${PORT}/icons/alert.svg`)
   console.log(`  sprite:   http://localhost:${PORT}/sprite.svg`)

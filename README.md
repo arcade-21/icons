@@ -1,22 +1,20 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/nicked-nicky/pix/main/public/favicon.svg" width="72" height="72" alt="Pix logo" />
-
-<h1>Pix Icons</h1>
+<img src="https://raw.githubusercontent.com/arcade-21/icons/main/public/logo.svg" width="300" alt="Arcade 21 Icons" />
 
 <p><strong>158 hand-drawn 16×16 pixel icons for React. For now.</strong><br />
 Monochrome, themeable, tree-shakeable and typed.
-The icon companion to <a href="https://github.com/nicked-nicky/pix">Pix</a>.</p>
+The icon companion to <a href="https://github.com/arcade-21/ui">Arcade 21 UI</a>.</p>
 
 <p>
-  <a href="https://www.npmjs.com/package/@nicked-nicky/pix-icons-react"><img src="https://img.shields.io/npm/v/@nicked-nicky/pix-icons-react?style=flat-square&labelColor=0b1415&color=f3b958" alt="npm version" /></a>
-  <a href="https://www.npmjs.com/package/@nicked-nicky/pix-icons-react"><img src="https://img.shields.io/npm/dm/@nicked-nicky/pix-icons-react?style=flat-square&labelColor=0b1415&color=4bc292" alt="npm downloads" /></a>
-  <a href="https://github.com/nicked-nicky/pix-icons/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/nicked-nicky/pix-icons/pages.yml?style=flat-square&labelColor=0b1415&color=009dff" alt="Pages status" /></a>
-  <a href="https://github.com/nicked-nicky/pix-icons/blob/main/LICENSE"><img src="https://img.shields.io/npm/l/@nicked-nicky/pix-icons-react?style=flat-square&labelColor=0b1415&color=8867a5" alt="MIT license" /></a>
+  <a href="https://www.npmjs.com/package/@arcade-21/icons"><img src="https://img.shields.io/npm/v/@arcade-21/icons?style=flat-square&labelColor=0b1415&color=f3b958" alt="npm version" /></a>
+  <a href="https://www.npmjs.com/package/@arcade-21/icons"><img src="https://img.shields.io/npm/dm/@arcade-21/icons?style=flat-square&labelColor=0b1415&color=4bc292" alt="npm downloads" /></a>
+  <a href="https://github.com/arcade-21/icons/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/arcade-21/icons/pages.yml?style=flat-square&labelColor=0b1415&color=009dff" alt="Pages status" /></a>
+  <a href="https://github.com/arcade-21/icons/blob/main/LICENSE"><img src="https://img.shields.io/npm/l/@arcade-21/icons?style=flat-square&labelColor=0b1415&color=8867a5" alt="MIT license" /></a>
 </p>
 
 <p>
-  <a href="https://nicked-nicky.github.io/pix-icons/"><img src="https://img.shields.io/badge/OPEN_THE_GALLERY-f3b958?style=for-the-badge&labelColor=0b1415" alt="Open the gallery" /></a>
+  <a href="https://arcade-21.github.io/icons/"><img src="https://img.shields.io/badge/OPEN_THE_GALLERY-f3b958?style=for-the-badge&labelColor=0b1415" alt="Open the gallery" /></a>
 </p>
 
 </div>
@@ -32,7 +30,7 @@ The icon companion to <a href="https://github.com/nicked-nicky/pix">Pix</a>.</p>
 ## Install
 
 ```sh
-npm install @nicked-nicky/pix-icons-react
+npm install @arcade-21/icons
 ```
 
 React 18 or newer is required as a peer dependency.
@@ -40,7 +38,7 @@ React 18 or newer is required as a peer dependency.
 ## Usage
 
 ```tsx
-import { AlertTriangle } from "@nicked-nicky/pix-icons-react";
+import { AlertTriangle } from "@arcade-21/icons";
 
 export function Warning() {
   return (
@@ -61,7 +59,7 @@ Components accept all SVG props and forward `ref` to the `<svg>`. `size` default
 
 ## Gallery
 
-Browse every icon at **[nicked-nicky.github.io/pix-icons](https://nicked-nicky.github.io/pix-icons/)**.
+Browse every icon at **[arcade-21.github.io/icons](https://arcade-21.github.io/icons/)**.
 
 ## Development
 
@@ -81,9 +79,9 @@ Adding an icon? See [CONTRIBUTE.md](./CONTRIBUTE.md).
   <a href="#install">Install</a> ·
   <a href="#usage">Usage</a> ·
   <a href="#development">Development</a> ·
-  <a href="https://nicked-nicky.github.io/pix-icons/">Gallery</a> ·
-  <a href="https://www.npmjs.com/package/@nicked-nicky/pix-icons-react">npm</a> ·
-  <a href="https://github.com/nicked-nicky/pix-icons">GitHub</a> ·
+  <a href="https://arcade-21.github.io/icons/">Gallery</a> ·
+  <a href="https://www.npmjs.com/package/@arcade-21/icons">npm</a> ·
+  <a href="https://github.com/arcade-21/icons">GitHub</a> ·
   <a href="https://www.figma.com/community/file/1714007280713305633/pixicons">Figma</a>
 </p>
 

@@ -51,13 +51,20 @@ describe('generated icon set', () => {
     expect(byName.get('mic-on')?.source).toBe('Mic ON.svg')
   })
 
+  it('copies public assets into the site', () => {
+    expect(read('site/logo.svg')).toBe(read('public/logo.svg'))
+    expect(read('site/favicon.svg')).toBe(read('public/favicon.svg'))
+  })
+
   it('is deployable under a GitHub Pages subpath', () => {
     expect(existsSync(join(root, 'site/.nojekyll'))).toBe(true)
     for (const icon of manifest.icons) expect(icon.url.startsWith('/')).toBe(false)
 
     const gallery = read('site/index.html')
-    expect(gallery).toContain('href="sprite.svg#pix-')
+    expect(gallery).toContain('href="sprite.svg#arcade-')
     expect(gallery).toContain("fetch('icons.json')")
+    expect(gallery).toContain('href="favicon.svg"')
+    expect(gallery).toContain('src="logo.svg"')
     expect(gallery).not.toContain('src="/')
   })
 })

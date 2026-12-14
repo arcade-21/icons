@@ -77,6 +77,6 @@ describe('tree-shaking', () => {
   }
 
   it('pulls only the selected icon from the package', async () => {
-    expect(await bundleSize('@nicked-nicky/pix-icons-react')).toBeLessThan(5_000)
+    expect(await bundleSize('@arcade-21/icons')).toBeLessThan(5_000)
   })
 })

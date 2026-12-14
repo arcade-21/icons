@@ -5,8 +5,8 @@
 1. Clone the repo and install dependencies:
 
 ```sh
-git clone https://github.com/nicked-nicky/pix-icons.git
-cd pix-icons
+git clone https://github.com/arcade-21/icons.git
+cd icons
 npm install
 git checkout -b icon/my-icon
 ```

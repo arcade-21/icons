@@ -1,15 +1,15 @@
 {
-  "name": "@nicked-nicky/pix-icons-react",
+  "name": "@arcade-21/icons",
   "version": "0.1.1",
-  "description": "158 hand-drawn 16x16 pixel icons as React components.",
+  "description": "158 hand-drawn 16x16 pixel icons as React components, by Arcade 21.",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nicked-nicky/pix-icons.git"
+    "url": "git+https://github.com/arcade-21/icons.git"
   },
-  "homepage": "https://nicked-nicky.github.io/pix-icons/",
+  "homepage": "https://arcade-21.github.io/icons/",
   "bugs": {
-    "url": "https://github.com/nicked-nicky/pix-icons/issues"
+    "url": "https://github.com/arcade-21/icons/issues"
   },
   "publishConfig": {
     "access": "public"
@@ -46,7 +46,7 @@
     "icons",
     "svg",
     "pixel",
-    "pix",
+    "arcade",
     "react"
   ],
   "peerDependencies": {
